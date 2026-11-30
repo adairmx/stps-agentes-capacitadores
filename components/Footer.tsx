@@ -106,6 +106,11 @@ export default function Footer() {
           <p className="mt-2 text-sm">
             Capacitación certificada ante la Secretaría del Trabajo y Previsión Social
           </p>
+          <p className="mt-4 text-xs leading-relaxed text-gray-500 break-words">
+            Desarrollado con precisión quirúrgica, los más altos estándares y desbordante pasión
+            por <span className="font-semibold text-gray-400">Invictvs</span> — Desarrollando
+            mundos nuevos desde 2013
+          </p>
         </div>
       </div>
     </footer>
