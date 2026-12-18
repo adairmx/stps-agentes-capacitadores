@@ -108,7 +108,16 @@ export default function Footer() {
           </p>
           <p className="mt-4 text-xs leading-relaxed text-gray-500 break-words">
             Desarrollado con precisión quirúrgica, los más altos estándares y desbordante pasión
-            por <span className="font-semibold text-gray-400">Invictvs</span> — Desarrollando
+            por{" "}
+            <a
+              href="https://goinvictvs.com"
+              target="_blank"
+              rel="noopener"
+              className="font-semibold text-gray-400 hover:text-white hover:underline"
+            >
+              Invictvs
+            </a>{" "}
+            — Desarrollando
             mundos nuevos desde 2013
           </p>
         </div>
